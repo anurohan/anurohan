@@ -22,7 +22,7 @@
 <line x1="40" y1="142" x2="960" y2="142" stroke="#16283a"/>
 <g class="m" font-size="13">
 <text x="40" y="170" fill="#4fd8ff" fill-opacity=".8">PROBLEM</text><text x="130" y="170" fill="#c9d1d9">Engineering intelligent workflows and real-world system applications.</text>
-<text x="40" y="194" fill="#4fd8ff" fill-opacity=".8">STACK</text><text x="130" y="194" fill="#c9d1d9">Ai-learning · Document-extraction · Electron · Ollama · Rag · TypeScript · JavaScript · HTML</text>
+<text x="40" y="194" fill="#4fd8ff" fill-opacity=".8">STACK</text><text x="130" y="194" fill="#c9d1d9">Ai-learning · Document-extraction · Electron · Ollama · Rag · JavaScript · TypeScript · HTML</text>
 <text x="40" y="218" fill="#4fd8ff" fill-opacity=".8">FEATURE</text><text x="130" y="218" fill="#c9d1d9">Local-first AI learning and productivity workspace with document extraction, source-cited…</text>
 </g>
 </svg>

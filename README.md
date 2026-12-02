@@ -112,7 +112,7 @@
 <div align="center">
 
 <a href="https://github.com/anurohan/Mentora-ai">
-  <img src="./assets/recent-project.svg?v=1795550121" alt="Featured Project — MENTORA AI" width="100%"/>
+  <img src="./assets/recent-project.svg?v=1796144417" alt="Featured Project — MENTORA AI" width="100%"/>
 </a>
 
 <br/><br/>
